@@ -1,0 +1,3 @@
+backend-.\venv\Scripts\python.exe -m uvicorn app.main:app --reload
+frontend-npm run dev
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2YjE1NDdlMGVkODJiMTkyZTNlNDZlNmEiLCJyb2xlIjoidXNlciIsImV4cCI6MTc5Njc2NjgzM30.nkO1qDw9vMYewjxsnGjJRZYVGukUlfU4QJERn3-gOnY
